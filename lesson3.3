@@ -1,0 +1,48 @@
+import turtle
+
+t = turtle.Turtle()
+t.speed(3)
+
+# 1. Vẽ ngôi nhà (Hình vuông và Tam giác)
+for i in range(4): # Thân nhà
+    t.forward(100)
+    t.left(90)
+t.goto(0, 100)
+t.fillcolor("red")
+t.begin_fill()
+for i in range(3): # Mái nhà
+    t.forward(100)
+    t.left(120)
+t.end_fill()
+
+# 2. Vẽ mặt trời (Hình tròn)
+t.penup()
+t.goto(-100, 150)
+t.pendown()
+t.color("orange")
+t.begin_fill()
+t.circle(30)
+t.end_fill()
+
+# 3. Vẽ cây (Đường thẳng và Hình tròn)
+t.penup()
+t.goto(200, 0)
+t.pendown()
+t.color("brown")
+t.left(90)
+t.forward(40) # Thân cây
+t.color("green")
+t.begin_fill()
+t.circle(40) # Tán lá
+t.end_fill()
+
+# 4. Vẽ em bé (Người que đơn giản)
+t.penup()
+t.goto(50, 0)
+t.pendown()
+t.color("black")
+t.forward(30) # Thân
+t.circle(10) # Đầu
+
+turtle.done()
+
